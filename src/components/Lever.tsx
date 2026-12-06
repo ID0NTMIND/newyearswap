@@ -18,9 +18,7 @@ export function Lever({ disabled, pulling, onClick, actionLabel }: LeverProps) {
     >
       <span className="lever-column" aria-hidden="true">
         <span className="lever-track" />
-        <span className="lever-arm">
-          <span className="lever-knob" />
-        </span>
+        <span className="lever-knob" />
         <span className="lever-base" />
       </span>
       <span className="lever-caption" aria-hidden="true">

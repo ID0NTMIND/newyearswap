@@ -944,29 +944,11 @@ input:disabled {
   box-shadow: inset 0 0 10px #000;
 }
 
-.lever-arm {
-  position: absolute;
-  left: 50%;
-  bottom: 40px;
-  width: 14px;
-  height: 176px;
-  transform-origin: 50% 100%;
-  transform: translateX(-50%) rotate(-4deg);
-  transition: transform 0.3s steps(5, end);
-  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.5));
-}
-
-.lever-rod {
-  position: absolute;
-  inset: 0;
-  border: 2px solid #0a0518;
-  background: linear-gradient(90deg, #6d5e9e, #e6e0ff 42%, #8f83b8 70%, #4b3d78);
-}
-
 .lever-knob {
   position: absolute;
   left: 50%;
-  top: -28px;
+  bottom: 182px;
+  z-index: 2;
   width: 62px;
   height: 62px;
   transform: translateX(-50%);
@@ -977,13 +959,11 @@ input:disabled {
     0 0 30px rgba(255, 45, 111, 0.65),
     inset -6px -8px 0 rgba(0, 0, 0, 0.22),
     inset 5px 6px 0 rgba(255, 255, 255, 0.22);
-}
-
-.lever.is-pulling .lever-arm {
-  transform: translateX(-50%) rotate(27deg) scaleY(0.94);
+  transition: transform 0.28s steps(4, end);
 }
 
 .lever.is-pulling .lever-knob {
+  transform: translateX(-50%) translateY(118px);
   box-shadow:
     0 0 30px rgba(255, 45, 111, 0.75),
     inset -5px -7px 0 rgba(0, 0, 0, 0.24);
