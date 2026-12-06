@@ -99,13 +99,10 @@ export function TicketPage({ ticket, onExit }: TicketPageProps) {
                 <button type="button" className="btn" onClick={copyLink}>
                   ССЫЛКА НА БИЛЕТ
                 </button>
-                <button type="button" className="btn btn--ghost" onClick={onExit}>
-                  К АВТОМАТУ
-                </button>
               </div>
 
               <p className="ticket-page-note">
-                В ссылке только имя получателя. Всё считается и хранится в браузере — без сервера.
+                В ссылке только имя получателя. Не пересылай её другим — это твой личный билет.
               </p>
             </>
           ) : (
